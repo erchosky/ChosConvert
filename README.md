@@ -15,6 +15,10 @@ ChosConvert es una aplicación nativa que organiza las conversiones según lo qu
 
 [Funciones](#funciones) · [Privacidad](#privacidad) · [Arquitectura](#arquitectura) · [Compilación](#compilación) · [Documentación](#documentación)
 
+## Por dónde empezaría
+
+Si quieres probarlo rápido, carga dos imágenes de ejemplo y elige una carpeta de salida. Puedes comparar cuánto ocupan y revisar si conservan los metadatos que te interesan. Para vídeo, empezaría por los ajustes de tamaño y dejaría los códecs manuales para cuando ya sepas qué formato necesitas.
+
 ## Vista previa
 
 | Archivos y acciones | Configuración y resultados |
