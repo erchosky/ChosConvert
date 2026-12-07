@@ -4,6 +4,11 @@
 
 # ChosConvert
 
+Hay veces que simplemente quieres convertir una foto, comprimir un vídeo o sacar el audio de un archivo y acabas en una web random subiendo tus cosas. ChosConvert es una app para hacer eso directamente desde el Mac, sin depender de Internet.
+
+Trabaja con imágenes, vídeo y audio, permite elegir un tamaño objetivo, quitar metadatos y preparar varios archivos a la vez. Tiene opciones sencillas y otras más avanzadas para tocar códecs y calidad, y no sobrescribe tus archivos originales.
+
+
 **Convierte, comprime y prepara archivos desde tu Mac, sin conexión.**
 
 ChosConvert es una aplicación nativa que organiza las conversiones según lo que quieres conseguir: reducir el tamaño, ajustar un vídeo a un límite, extraer el audio o eliminar la ubicación de una foto. El modo avanzado permite elegir códecs, codificadores y tasas de bits.
